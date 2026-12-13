@@ -4250,7 +4250,7 @@
     },
     "noblePhantasm": {
       "card": "buster",
-      "value": 1000
+      "value": 1200
     },
     "classPassive": [
       {
@@ -5208,7 +5208,7 @@
     },
     "noblePhantasm": {
       "card": "buster",
-      "value": 500
+      "value": 600
     },
     "classPassive": [
       {
@@ -7138,7 +7138,7 @@
     },
     "noblePhantasm": {
       "card": "arts",
-      "value": 750
+      "value": 900
     },
     "classPassive": [
       {
@@ -11968,7 +11968,7 @@
     },
     "noblePhantasm": {
       "card": "quick",
-      "value": 1000
+      "value": 1200
     },
     "classPassive": [
       {
@@ -14434,7 +14434,7 @@
     },
     "noblePhantasm": {
       "card": "quick",
-      "value": 1000
+      "value": 1200
     },
     "classPassive": [
       {
