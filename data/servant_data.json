@@ -1916,7 +1916,7 @@
       },
       "noblePhantasm": {
         "card": "buster",
-        "value": 500
+        "value": 600
       },
       "classPassive": [
         {
@@ -17090,5 +17090,5 @@
       ]
     }
   ],
-  "lastQuestOpenAt": 0
+  "lastQuestOpenAt": 1796979600
 }
