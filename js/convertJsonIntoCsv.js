@@ -24,7 +24,7 @@ const csvHeader = [
 
 function convertJsonIntoCsv() {
   const jsonData = fs.readFileSync(jsonPath, 'utf-8')
-  const servants = JSON.parse(jsonData)
+  const servants = JSON.parse(jsonData).servants
   const csvData = [csvHeader]
 
   let version = 1
@@ -73,8 +73,8 @@ function convertToCsvLine(servantData, collectionNo) {
     servantData.className === 'moonCancer'
       ? 'mooncancer'
       : servantData.className === 'alterEgo'
-      ? 'alterego'
-      : servantData.className,
+        ? 'alterego'
+        : servantData.className,
     servantData.attribute,
     servantData.atkMax.toString(),
     servantData.atk120.toString(),
