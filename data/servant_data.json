@@ -17088,6 +17088,63 @@
           "count": -1
         }
       ]
+    },
+    {
+      "aaId": 306500,
+      "id": "306500",
+      "collectionNo": 488,
+      "name": "ジャンヌ・ダルク・オルタ・サンタ",
+      "rarity": 5,
+      "className": "lancer",
+      "attribute": "human",
+      "atkMax": 11545,
+      "atk120": 14834,
+      "starGen": 11.8,
+      "npGain": 0.41,
+      "hitCounts": {
+        "buster": 3,
+        "arts": 4,
+        "quick": 5,
+        "extra": 5,
+        "np": 6
+      },
+      "noblePhantasm": {
+        "card": "arts",
+        "value": 750
+      },
+      "classPassive": [
+        {
+          "type": "criticalBuff",
+          "value": 10,
+          "turn": -1,
+          "count": -1
+        }
+      ]
+    },
+    {
+      "aaId": 506100,
+      "id": "506100",
+      "collectionNo": 489,
+      "name": "天草四郎〔サンタ〕",
+      "rarity": 4,
+      "className": "caster",
+      "attribute": "human",
+      "atkMax": 8544,
+      "atk120": 12146,
+      "starGen": 11,
+      "npGain": 0.45,
+      "hitCounts": {
+        "buster": 3,
+        "arts": 4,
+        "quick": 4,
+        "extra": 5,
+        "np": 0
+      },
+      "noblePhantasm": {
+        "card": "buster",
+        "value": 0
+      },
+      "classPassive": []
     }
   ],
   "lastQuestOpenAt": 1796979600
